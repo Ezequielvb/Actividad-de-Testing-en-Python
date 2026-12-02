@@ -12,11 +12,9 @@ import unicodedata
 def quitarTildes(texto):
     resultado = ""
     for char in texto:
-        # La ñ es una letra distinta de la n, así que no se le quita la virgulilla
         if char in "ñÑ":
             resultado += char
         else:
-            # NFD separa la letra de su tilde o diéresis; las marcas ("Mn") se descartan
             for parte in unicodedata.normalize("NFD", char):
                 if unicodedata.category(parte) != "Mn":
                     resultado += parte
