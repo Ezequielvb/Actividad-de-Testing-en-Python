@@ -1,6 +1,4 @@
-r"""
-Autor. Ezequiel Vargas Berrocal
-"""
+
 from src.texto.charfun import esPalindromo
 
 
